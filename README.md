@@ -1,4 +1,3 @@
-# Nyakallo-Joy-Nteso
 # Hi, I'm Nyakallo 👋
 
 I'm a **BComHons Information Systems graduate** from the University of Johannesburg with a passion for technology, data, and building software solutions that solve real-world problems.
